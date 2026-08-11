@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyFlow</title>
+
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 Study-Together</h1>
+        <p>Your smart study planner</p>
+    </header>
+
+    <main>
+<section class="timer">
+    <h2>⏱️ Study Timer</h2>
+
+    <div id="timer">25:00</div>
+
+    <div class="timer-progress">
+        <div id="timerFill"></div>
+    </div>
+
+    <button id="startBtn">▶ Start</button>
+    <button id="pauseBtn">⏸ Pause</button>
+    <button id="resetBtn">🔄 Reset</button>
+</section>
+        <section class="welcome">
+            <h2>Welcome back! 👋</h2>
+            <p>Let's make today a productive day.</p>
+        </section>
+
+        <section class="progress">
+            <h2>Today's Progress</h2>
+
+            <div class="progress-box">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+
+                <p>60% completed</p>
+            </div>
+        </section>
+
+        <section class="subjects">
+
+            <h2>📖 My Subjects</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <span>📐</span>
+                    <h3>Mathematics</h3>
+                    <p>Practice exercises</p>
+                </div>
+
+                <div class="card">
+                    <span>⚛️</span>
+                    <h3>Physics</h3>
+                    <p>Review today's lesson</p>
+                </div>
+
+                <div class="card">
+                    <span>💻</span>
+                    <h3>Programming</h3>
+                    <p>Practice HTML & CSS</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="tasks">
+
+    <h2>✅ Today's Tasks</h2>
+
+    <label>
+        <input type="checkbox" class="task">
+        Study Mathematics
+    </label>
+
+    <label>
+        <input type="checkbox" class="task">
+        Review Physics
+    </label>
+
+    <label>
+        <input type="checkbox" class="task">
+        Practice HTML & CSS
+    </label>
+
+    <label>
+        <input type="checkbox" class="task">
+        Study for 3 hour
+    </label>
+
+    <div class="progress-text">
+        <span id="taskProgress">0%</span> completed
+    </div>
+
+    <div class="task-progress">
+        <div id="taskFill"></div>
+    </div>
+
+</section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ for students</p>
+    </footer>
+</section>
+<script src="script.js"></script>
+</body>
+
+</html>

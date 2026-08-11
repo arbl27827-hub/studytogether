@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f1ff;
+    color: #29243a;
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    background: #6c5ce7;
+    color: white;
+    padding: 35px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.welcome {
+    border-left: 6px solid #6c5ce7;
+}
+
+.welcome h2,
+.progress h2,
+.subjects h2,
+.tasks h2 {
+    margin-bottom: 15px;
+}
+
+.progress-bar {
+    height: 15px;
+    background: #e5e1f5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 60%;
+    height: 100%;
+    background: #6c5ce7;
+}
+
+.progress-box p {
+    margin-top: 10px;
+    color: #6c5ce7;
+    font-weight: bold;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 200px;
+    padding: 20px;
+    background: #f4f1ff;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card span {
+    font-size: 30px;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.tasks label {
+    display: block;
+    padding: 15px;
+    margin: 10px 0;
+    background: #f4f1ff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.tasks input {
+    margin-right: 10px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #777;
+}
+#timer {
+    font-size: 55px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+    color: #6c5ce7;
+}
+
+.timer {
+    text-align: center;
+}
+
+.timer-progress {
+    width: 100%;
+    height: 12px;
+    background: #e5e1f5;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#timerFill {
+    width: 0%;
+    height: 100%;
+    background: #6c5ce7;
+    transition: width 1s linear;
+}
+
+.timer button {
+    margin: 5px;
+}
+.progress-text {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #6c5ce7;
+}
+
+.task-progress {
+    width: 100%;
+    height: 12px;
+    background: #e5e1f5;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+#taskFill {
+    width: 0%;
+    height: 100%;
+    background: #6c5ce7;
+    transition: width 0.4s ease;
+}
